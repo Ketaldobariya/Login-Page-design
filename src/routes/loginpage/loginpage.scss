@@ -1,0 +1,230 @@
+@use "../../scss/main.scss" as *;
+@use "../../scss/font/font.scss" as *;
+@use "../../scss/theme/theme.scss" as *;
+@use "../../scss/typography/typography.scss" as *;
+
+.loginpage {
+  width: 100%;
+  height: 100dvh;
+
+  .auth-grid {
+    display: grid;
+    grid-template-columns: 1fr 507px;
+    height: 100vh;
+    gap: 0;
+    @media (max-width: 1024px) {
+      grid-template-columns: 1fr 407px;
+    }
+    @media (max-width: 768px) {
+      grid-template-columns: 1fr;
+    }
+    .leftside {
+      background-color: $blackbg;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      .contant {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+
+        .contant-width {
+          width: 467px;
+          @media (max-width: 1024px) {
+            width: 390px;
+          }
+          @media (max-width: 576px) {
+            width: 250px;
+          }
+          h5 {
+            @include inter-primary;
+            @include font24;
+            font-weight: 700;
+            color: $white;
+            margin: 0 0 40px;
+            display: block;
+            letter-spacing: 0.3px;
+            @media (max-width: 1024px) {
+              @include font20;
+            }
+            @media (max-width: 1024px) {
+              @include font16;
+            }
+            @media (max-width: 320px) {
+              @include font14;
+              margin-bottom: 20px;
+            }
+          }
+          .input {
+            padding: 0 0 40px;
+            width: 100%;
+            label {
+              @include font14;
+              font-weight: 500;
+              color: $grey100;
+              display: block;
+              padding: 0 0 4px;
+              @include inter-primary;
+            }
+
+            input {
+              width: 100%;
+              height: 43px;
+              border: 1px solid $block100;
+              border-radius: 4px;
+              @include font16;
+              font-weight: 400;
+              padding: 0 12px;
+              background-color: transparent;
+              color: $white;
+              transition: 0.3s ease-in-out;
+              @include inter-primary;
+              @media (max-width: 576px) {
+                @include font14;
+                height: 33px;
+              }
+            }
+          }
+
+          .input {
+            padding: 0 0 40px;
+            width: 100%;
+            @media (max-width: 320px) {
+              padding: 0 0 30px;
+            }
+            label {
+              @include font14;
+              font-weight: 500;
+              color: $grey100;
+              display: block;
+              padding: 0 0 4px;
+              @include inter-primary;
+            }
+
+            .input-relative {
+              position: relative;
+              input {
+                width: 100%;
+                height: 43px;
+                border: 1px solid $block100;
+                border-radius: 4px;
+                @include font16;
+                font-weight: 400;
+                padding: 0 12px;
+                background-color: transparent;
+                color: $white;
+                transition: 0.3s ease-in-out;
+                @include inter-primary;
+                @media (max-width: 576px) {
+                  @include font14;
+                  height: 33px;
+                }
+              }
+
+              .eye-svg {
+                position: absolute;
+                top: 50%;
+                transform: translateY(-50%);
+                right: 12px;
+                display: flex;
+                align-items: center;
+                cursor: pointer;
+                img {
+                  max-width: 100%;
+                  @media (max-width: 576px) {
+                    width: 14px;
+                  }
+                }
+              }
+            }
+          }
+          .input input:focus {
+            border: 1px solid $blue100;
+            transition: 0.3s ease-in-out;
+            outline: none;
+          }
+          .fill-button-lg {
+            padding: 0 0 40px;
+            @media (max-width: 320px) {
+              padding: 0 0 20px;
+            }
+            button {
+              color: $white;
+              background-color: $blue;
+              padding: 12px;
+              width: 100%;
+              border: none;
+              @include font16;
+              @include inter-bold;
+              transition: 0.3s ease-in-out;
+              font-weight: 500;
+              cursor: pointer;
+              border-radius: 4px;
+              @media (max-width: 576px) {
+                @include font14;
+              }
+            }
+            button:hover {
+              background-color: #3b72ff;
+            }
+          }
+          .forgot-botton {
+            button {
+              background-color: transparent;
+              color: $white;
+              padding: 12px;
+              width: 100%;
+              border: none;
+              @include font16;
+              @include inter-primary;
+              transition: 0.3s ease-in-out;
+              font-weight: 500;
+              cursor: pointer;
+              border-radius: 4px;
+              @media (max-width: 576px) {
+                @include font14;
+              }
+            }
+            button:hover {
+              background-color: #3b72ff;
+            }
+          }
+        }
+      }
+    }
+    .rightside {
+      background-color: $lightblack;
+      padding: 0 60px;
+      display: flex;
+      align-items: center;
+      @media (max-width: 768px) {
+        display: none;
+      }
+      .left-contant {
+        h4 {
+          @include font20;
+          font-weight: 600;
+          @include inter-primary;
+          color: $white;
+          margin: 0 0 33px;
+          letter-spacing: 0.2px;
+          @media (max-width: 1024px) {
+            @include font18;
+            text-align: center;
+          }
+        }
+        p {
+          @include font16;
+          font-weight: 400;
+          @include inter-primary;
+          color: $silver;
+          margin: 0;
+          @media (max-width: 1024px) {
+            text-align: center;
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,122 @@
+@use "../../../scss/main.scss" as *;
+@use "../../../scss/font/font.scss" as *;
+@use "../../../scss/theme/theme.scss" as *;
+@use "../../../scss/typography/typography.scss" as *;
+
+.left-side{
+    width: 239px;
+    position: sticky;
+    top: 0;
+    z-index: 99;
+    height: 100vh;
+    .sidebar{
+        background-color: $lightblack;
+        height: 100%;
+        border: 1px solid $block100;
+        position: sticky;
+        top: 0;
+        // overflow: auto;
+        .logo{
+            padding: 60px 0 40px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            .logo-svg{
+                img{
+                    max-width: 100%;
+                    cursor: pointer;
+                max-width: 100%;
+                }
+            }
+        }
+        .sidebar-contant{
+            padding: 0 0 10px;
+            border-bottom: 1px solid $block100;
+            .dashboard{
+                padding: 10px 20px 10px 24px;
+                cursor: pointer;
+                display: flex;
+                align-items: center;
+                transition: .3s ease-in-out;
+                margin: 0 0 10px;
+                border-right: 4px solid transparent;
+                .homesvg{
+                    max-width: 18px;
+                    display: flex;
+                    align-items: center;
+                    img{
+                        width: 100%;
+                    }
+                }
+                .text{
+                    padding: 0 0 0 8px;
+                    width: 100%;
+                    justify-content: space-between;
+                    display: flex;
+                    span{
+                        @include font14;
+                        font-weight: 400;
+                        @include inter-primary;
+                        color: $grey100;
+                        transition: .3s ease-in-out;
+                    }
+                }
+            }
+            .pie{
+                margin: 0 0 0 0;
+            }
+            .dashboard:hover{
+                background-color: rgba(0, 70, 250, .1);
+                color: #FFFFFF;
+                border-right: 4px solid $blue;
+
+            }
+        }
+        .help{
+            padding: 0 24px 30px 24px;
+            margin-top: 150px;
+            .help-text{
+                padding: 0 0 24px;
+                p{
+                    @include font14;
+                    font-weight: 500;
+                    @include inter-primary;
+                    color: $white;
+                    margin: 0 0 4px;
+                }
+                span{
+                    @include font14;
+                    font-weight: 400;
+                    @include inter-primary;
+                    color: $grey200;
+                    display: block;
+                }
+            }
+            .helpcenterbtn{
+                button{
+                    border: none;
+                    background-color: $skyblue;
+                    cursor: pointer;
+                    padding: 12px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+                    width: 100%;
+                    border-radius: 4px;
+                    @include font16;
+                    @include inter-primary;
+                    font-weight: 500;
+                    color: $blue;
+                    span{
+                        padding-right: 4px;
+                        display: block;
+                    }
+                    img{
+                        max-width: 100%;
+                    }
+                }
+
+            }
+        }
+    }
+}

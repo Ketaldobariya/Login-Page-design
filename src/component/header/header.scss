@@ -1,0 +1,64 @@
+@use "../../scss/main.scss" as *;
+@use "../../scss/font/font.scss" as *;
+@use "../../scss/theme/theme.scss" as *;
+@use "../../scss/typography/typography.scss" as *;
+
+
+
+header{
+    
+    background-color: $black500;
+    padding: 18px 0 18px 40px;
+    // width: 931.82px;
+    width: 100%;
+.header{
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    
+    .header-right{
+        display: flex;
+        align-items: center;
+        cursor: pointer;
+        .search{
+            background-color: $black600;
+            padding: 8px;
+            width: 36px;
+            height: 36px;
+            border: none;
+            border-radius: 4px;
+            img{
+                max-width: 100%;
+            }
+        }
+        .bell{
+            margin: 0 20px 0 8px;
+        }
+        .header-profile{
+            padding-left: 20px;
+            border-left: 1px solid $block100;
+            .profile-flex{
+                display: grid;
+                align-items: center;
+                grid-template-columns: 24px 1fr;
+                gap: 10px;
+                .profile-pic{
+                    cursor: pointer;
+                }
+                .header-profilename{
+                    display: flex;
+                    align-items: center;
+                    p{
+                        @include font16;
+                        @include inter-primary;
+                        padding-right: 10px;
+                        font-weight: 500;
+                        color: $white;
+                    }
+                }
+            }
+        }
+    }
+
+}
+}
